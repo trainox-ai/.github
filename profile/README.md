@@ -8,7 +8,7 @@ for medical imaging.
 
 ## Start here
 - 📖 [Quick start guide](https://github.com/trainox-ai/trainox/blob/main/docs/quick-start.md)
-- 🔌 [API reference](https://github.com/trainox-ai/trainox/blob/main/docs/api.md)
+<!-- - 🔌 [API reference](https://github.com/trainox-ai/trainox/blob/main/docs/api.md) -->
 - 🎬 Demos and guides: [trainox-ai/trainox](https://github.com/trainox-ai/trainox)
 
 ## What you can do
