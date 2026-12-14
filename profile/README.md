@@ -7,7 +7,7 @@ for medical imaging.
 🌐 [trainox.ai](https://trainox.ai) · ✉️ [support@trainox.ai](mailto:support@trainox.ai)
 
 ## Start here
-- 📖 [Quick start guide](https://github.com/trainox-ai/trainox/blob/main/docs/quick-start.md)
+- 📖 [Quick start guide](https://github.com/trainox-ai/trainox/blob/main/docs/quickstart.md)
 <!-- - 🔌 [API reference](https://github.com/trainox-ai/trainox/blob/main/docs/api.md) -->
 - 🎬 Demos and guides: [trainox-ai/trainox](https://github.com/trainox-ai/trainox)
 
